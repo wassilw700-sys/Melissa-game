@@ -13,7 +13,7 @@ jobs:
           distribution: temurin
           java-version: 21
       - run: |
-          unzip -o Melissa.zip -d www
+          unzip -o "*.zip" -d www
           npm init -y
           npm i @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
           npx cap init "قوافل التاجر" com.melissa.caravan --web-dir www
